@@ -1,0 +1,17 @@
+{
+  "health": {
+    "status": "ok",
+    "mode": "mock"
+  },
+  "dashboard": {
+    "health_index": 74,
+    "seo_score": 71,
+    "geo_ai_score": 69,
+    "local_seo_score": 79
+  },
+  "geo_visibility": {
+    "share_of_voice": 28,
+    "confidence": "medium",
+    "quality_flags": ["small_sample"]
+  }
+}
